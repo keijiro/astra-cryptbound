@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d6b-2e1d-70cb-b19d-5cb2384b14ac",
+  "assetId": "01a26d6b-850f-78f5-a315-a5edef3fff13",
+  "approval": "yes",
+  "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design a very large closed gate, paired massive gothic arched double doors of dark vertical oak planks with elaborate wrought iron braces and antique brass rivets, one grand raised round golden sunburst medallion across both leaves at chest height. Heavy double archway of stacked ornate grey stone voussoirs and carved side pillars around the door. Slightly taller than wide. Architectural symmetrical front elevation. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design a very large closed gate, paired massive gothic arched double doors of dark vertical oak planks with elaborate wrought iron braces and antique brass rivets, one grand raised round golden sunburst medallion across both leaves at chest height. Heavy double archway of stacked ornate grey stone voussoirs and carved side pillars around the door. Slightly taller than wide. Architectural symmetrical front elevation. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d6b-253f-7491-9dfd-cc983aa82b34"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d6b-253f-7491-9dfd-cc983aa82b34"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d6b-2e1d-70cb-b19d-5cb2384b14ac",
+    "format": "png",
+    "sha256": "b166a9d07c8bc482d753904f9cf549c4838860b16338d721d1ef24307e76c9d0"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:21:35.0641210+00:00"
+}

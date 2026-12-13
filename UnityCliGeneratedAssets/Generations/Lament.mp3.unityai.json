@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-music-v2-5",
+  "orgId": "20067061194790",
+  "jobId": "01a26d69-b95d-7d63-8126-f3e8446b9b06",
+  "assetId": "01a26d69-ea88-7e6e-95f0-fd77fa4570e2",
+  "approval": "yes",
+  "prompt": "Instrumental original dark fantasy orchestral dungeon crawler game score. Recurring four note descending motif D C A G in D minor. No vocals or speech. Wide high fidelity dynamic stereo. Title music, echoing vast chamber, slow tragic and mysterious solo cello, harp, tolling bells over deep orchestral bass and ominous winds. Slowly rises to an emotional melody in the strings. Atmospheric and elegant.",
+  "modelName": "ElevenLabs Music v2.5",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Instrumental original dark fantasy orchestral dungeon crawler game score. Recurring four note descending motif D C A G in D minor. No vocals or speech. Wide high fidelity dynamic stereo. Title music, echoing vast chamber, slow tragic and mysterious solo cello, harp, tolling bells over deep orchestral bass and ominous winds. Slowly rises to an emotional melody in the strings. Atmospheric and elegant.",
+    "duration_seconds": 94,
+    "force_instrumental": true,
+    "output_format": "mp3_48000_240"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d69-b95d-7d63-8126-f3e8446b9b06",
+    "format": "mp3",
+    "sha256": "9a677b1dcbc22aab0b215de90fa2700d46b63e99f38c8aa1498d10b07945da0a"
+  },
+  "pointsCost": 52,
+  "createdAt": "2026-12-13T03:19:50.7645060+00:00"
+}

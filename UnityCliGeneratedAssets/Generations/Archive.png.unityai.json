@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-359b-7fd1-98b5-a0de3bd4eaa9",
+  "assetId": "01a26d8c-871d-7ad9-8576-5f37895b0ec9",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A massive ancient floor-standing monastic bookcase with a tall peaked tracery arch top and gilt carved posts. Battered blue-black oak cabinet, full shelves piled high with hundreds of small, old leather-bound books, faded scrolls and brass reliquary caskets. Small piles of closed books tumbled at the feet of the shelves. Flat back. No writing or legible words. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A massive ancient floor-standing monastic bookcase with a tall peaked tracery arch top and gilt carved posts. Battered blue-black oak cabinet, full shelves piled high with hundreds of small, old leather-bound books, faded scrolls and brass reliquary caskets. Small piles of closed books tumbled at the feet of the shelves. Flat back. No writing or legible words. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-2c2f-7715-ba6d-3cdb5896af94"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-2c2f-7715-ba6d-3cdb5896af94"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-359b-7fd1-98b5-a0de3bd4eaa9",
+    "format": "png",
+    "sha256": "a6f4ccead737226b6ca67bdd1a087e24fea131f34e9afb94dbda3e53342cb5ad"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:57:38.1662720+00:00"
+}

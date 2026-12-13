@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "patina-material",
+  "orgId": "20067061194790",
+  "jobId": "01a26d66-fae4-73cc-9893-735e1fb9ae63",
+  "assetId": "01a26d68-373b-7fc5-bb9c-a858295025c6",
+  "approval": "yes",
+  "prompt": "Square seamless tileable PBR texture, rough fractured surface of a single huge grey granite rock slab, natural noise of sharp weathered pits, craggy, very rugged, no bricks, no joints, grungy mineral stains and fine dirt. Historic weathered medieval castle dungeon photoreal AAA surface material, evenly lit, true top down orthographic, flat albedo no cast shadows.",
+  "modelName": "PATINA Material",
+  "modality": "Texture2d",
+  "params": {
+    "prompt": "Square seamless tileable PBR texture, rough fractured surface of a single huge grey granite rock slab, natural noise of sharp weathered pits, craggy, very rugged, no bricks, no joints, grungy mineral stains and fine dirt. Historic weathered medieval castle dungeon photoreal AAA surface material, evenly lit, true top down orthographic, flat albedo no cast shadows.",
+    "width": 1536,
+    "height": 1536,
+    "tiling_mode": "both"
+  },
+  "output": {
+    "index": 2,
+    "count": 5,
+    "generationId": "01a26d66-fae4-76da-8452-95a9e1d11fe1",
+    "type": "normal",
+    "format": "png",
+    "sha256": "885cd9d561cad441b8889fe71c0721e45bbf0fa49caa062bc9b6425305ed8e66"
+  },
+  "pointsCost": 16,
+  "createdAt": "2026-12-13T03:18:01.7409870+00:00"
+}

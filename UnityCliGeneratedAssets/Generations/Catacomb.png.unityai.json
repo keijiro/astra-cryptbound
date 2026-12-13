@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-356c-7ff7-be66-1b56767bdbca",
+  "assetId": "01a26d8c-8bb2-721c-a579-7eb046d8e668",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. One broad inset crypt ossuary altar. Monumental wall-shaped slab, a gothic recessed arched niche with crumbling limestone carved trefoil frame, stacked dozens of small realistic aged ivory dry skulls inside dark arch and three skulls and extinguished melted beeswax candles on the projecting ledge, low stepped plinth. Flat back against the wall. Weathered damp black granite. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. One broad inset crypt ossuary altar. Monumental wall-shaped slab, a gothic recessed arched niche with crumbling limestone carved trefoil frame, stacked dozens of small realistic aged ivory dry skulls inside dark arch and three skulls and extinguished melted beeswax candles on the projecting ledge, low stepped plinth. Flat back against the wall. Weathered damp black granite. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-2c2f-756c-9a2a-c7ab11416385"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-2c2f-756c-9a2a-c7ab11416385"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-356c-7ff7-be66-1b56767bdbca",
+    "format": "png",
+    "sha256": "e6ee68f53debcf83ddca7fffaed979762b1df446af818ec6b44eba55de9e97d6"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:57:39.4299530+00:00"
+}

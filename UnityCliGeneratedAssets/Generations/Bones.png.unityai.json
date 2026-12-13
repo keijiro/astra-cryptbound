@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d60-501f-7092-b441-b7674051439c",
+  "assetId": "01a26d60-b06e-7e7c-9049-c88018e24b07",
+  "approval": "yes",
+  "prompt": "Isolate and redraw JUST second from left in top row SKELETON warrior with bare ivory skull, brown torn linen rags, scale pauldrons, broad rusty cleaver sword and WOODEN shield from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. CRITICAL exploded view with THREE FULLY DISCONNECTED solid islands. Center the armless torso, head, shoulders and ragged cloth tail. Move BOTH floating gauntlet assemblies far outwards so a wide strip of transparent background separates them from torso on each side, no overlap even at shoulders. On viewer left the clenched gauntlet holding the entire vertical sword, on viewer right the other gauntlet behind its tall shield seen from front. Keep blade straight and vertical, broad and substantial. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Isolate and redraw JUST second from left in top row SKELETON warrior with bare ivory skull, brown torn linen rags, scale pauldrons, broad rusty cleaver sword and WOODEN shield from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. CRITICAL exploded view with THREE FULLY DISCONNECTED solid islands. Center the armless torso, head, shoulders and ragged cloth tail. Move BOTH floating gauntlet assemblies far outwards so a wide strip of transparent background separates them from torso on each side, no overlap even at shoulders. On viewer left the clenched gauntlet holding the entire vertical sword, on viewer right the other gauntlet behind its tall shield seen from front. Keep blade straight and vertical, broad and substantial. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+    "background": "transparent",
+    "quality": "high",
+    "width": 1280,
+    "height": 1280,
+    "reference_images": [
+      "01a26d60-4746-7385-9b89-44a0293e5f94"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d60-4746-7385-9b89-44a0293e5f94"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d60-501f-7092-b441-b7674051439c",
+    "format": "png",
+    "sha256": "98121db777cfea60143d30ac8e14391ce2d44140153de2984905f62be79be5de"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:09:46.2686720+00:00"
+}

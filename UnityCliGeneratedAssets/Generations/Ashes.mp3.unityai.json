@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-music-v2-5",
+  "orgId": "20067061194790",
+  "jobId": "01a26d69-b9eb-73c6-abaf-e19a5ed76f07",
+  "assetId": "01a26d6a-01c6-7b0e-84bb-7646ca3d79d4",
+  "approval": "yes",
+  "prompt": "Instrumental original dark fantasy orchestral dungeon crawler game score. Recurring four note descending motif D C A G in D minor. No vocals or speech. Wide high fidelity dynamic stereo. Dark underground ruins, fast 120 BPM insistent almost ritual rhythmic drums under driving low cello ostinato, haunting ancient bowed lyre and ominous percussive piano, glass harmonics and low horn. Majestic orchestration, growing sense of dread, emotional melodic lift halfway.",
+  "modelName": "ElevenLabs Music v2.5",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Instrumental original dark fantasy orchestral dungeon crawler game score. Recurring four note descending motif D C A G in D minor. No vocals or speech. Wide high fidelity dynamic stereo. Dark underground ruins, fast 120 BPM insistent almost ritual rhythmic drums under driving low cello ostinato, haunting ancient bowed lyre and ominous percussive piano, glass harmonics and low horn. Majestic orchestration, growing sense of dread, emotional melodic lift halfway.",
+    "duration_seconds": 140,
+    "force_instrumental": true,
+    "output_format": "mp3_48000_240"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d69-b9eb-73c6-abaf-e19a5ed76f07",
+    "format": "mp3",
+    "sha256": "e8826daf32f28f1535ad6c487fb26d1f363e7acbe5b6b8ebd5220f0033f5e6c8"
+  },
+  "pointsCost": 77,
+  "createdAt": "2026-12-13T03:19:57.0179870+00:00"
+}

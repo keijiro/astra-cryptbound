@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-bf67-7244-ae42-a5729db9cf0d",
+  "assetId": "01a26d8d-104e-75c9-9a20-4f4382b3e936",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A spire of charcoal black fractured basalt and jagged volcanic shards rising from scattered clinker, like a miniature volcanic peak. A dense, solid column of obsidian with deep orange lava fissures glowing through the cracks. One side has a stream of bright orange lava trickling down. No flame, no smoke, no halo. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A spire of charcoal black fractured basalt and jagged volcanic shards rising from scattered clinker, like a miniature volcanic peak. A dense, solid column of obsidian with deep orange lava fissures glowing through the cracks. One side has a stream of bright orange lava trickling down. No flame, no smoke, no halo. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-b670-7f19-a75b-a46ffa3d688b"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-b670-7f19-a75b-a46ffa3d688b"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-bf67-7244-ae42-a5729db9cf0d",
+    "format": "png",
+    "sha256": "e378f37087dcef9a4dffc5090868b3c3b76b3d39121775317f51b8fa642d8e52"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:58:13.4334660+00:00"
+}

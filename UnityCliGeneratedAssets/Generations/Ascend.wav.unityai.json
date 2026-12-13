@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-sound-effects-v3",
+  "orgId": "20067061194790",
+  "jobId": "01a26d69-1973-761d-b137-327549751a57",
+  "assetId": "01a26d69-3a4f-7f5c-856e-0693ce1d9b0a",
+  "approval": "yes",
+  "prompt": "Cinematic dark fantasy video game sound effect, detailed realistic foley, clean pristine recording with short stone chamber reflections, no music, no speech. Majestic brief musical level up flourish of cathedral bells, four sparkling notes arpeggio and choir pad, bright magical power up.",
+  "modelName": "ElevenLabs Sound Effects V3",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Cinematic dark fantasy video game sound effect, detailed realistic foley, clean pristine recording with short stone chamber reflections, no music, no speech. Majestic brief musical level up flourish of cathedral bells, four sparkling notes arpeggio and choir pad, bright magical power up.",
+    "duration": 2.6,
+    "loop": false,
+    "output_format": "wav"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d69-1973-761d-b137-327549751a57",
+    "format": "wav",
+    "sha256": "f7dbe828aadd37a1cdc6236b9682bdb355950169f298d4c25e72a8c3cebc0716"
+  },
+  "pointsCost": 3,
+  "createdAt": "2026-12-13T03:19:04.5427250+00:00"
+}

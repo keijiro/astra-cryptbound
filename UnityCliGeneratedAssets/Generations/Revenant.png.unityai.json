@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d61-27d1-7812-962a-3b92425fb65b",
+  "assetId": "01a26d61-7408-73ed-981f-e1e11cc68c43",
+  "approval": "yes",
+  "prompt": "Isolate and redraw JUST lower right GHOST LORD with a deep empty black hood, luminous purple eyes, crimson red torn robes and two clawed ghostly hands and gold chains with golden crescent amulet from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. One single contiguous detailed sculpture including the spectral claws, bring the robes to sharp staggered points. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Isolate and redraw JUST lower right GHOST LORD with a deep empty black hood, luminous purple eyes, crimson red torn robes and two clawed ghostly hands and gold chains with golden crescent amulet from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. One single contiguous detailed sculpture including the spectral claws, bring the robes to sharp staggered points. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+    "background": "transparent",
+    "quality": "high",
+    "width": 1280,
+    "height": 1280,
+    "reference_images": [
+      "01a26d61-1edc-7ffc-9dfb-19313131128e"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d61-1edc-7ffc-9dfb-19313131128e"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d61-27d1-7812-962a-3b92425fb65b",
+    "format": "png",
+    "sha256": "17b9b3d2820a517e57020298105b26aea7993904248e825f2df72dcae2951ed4"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:10:35.3104050+00:00"
+}

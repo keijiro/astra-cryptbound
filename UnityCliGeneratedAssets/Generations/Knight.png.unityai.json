@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d5e-e849-7f97-a065-775411b67b8c",
+  "assetId": "01a26d5f-4977-7137-9c74-0637e57f76be",
+  "approval": "yes",
+  "prompt": "Isolate and redraw JUST the top left PLAYER, the knight in polished scarred silver full plate with a closed barred visor and midnight blue tattered tabard from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. CRITICAL exploded view with THREE FULLY DISCONNECTED solid islands. Center the armless torso, head, shoulders and ragged cloth tail. Move BOTH floating gauntlet assemblies far outwards so a wide strip of transparent background separates them from torso on each side, no overlap even at shoulders. On viewer left the clenched gauntlet holding the entire vertical sword, on viewer right the other gauntlet behind its tall shield seen from front. Keep blade straight and vertical, broad and substantial. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Isolate and redraw JUST the top left PLAYER, the knight in polished scarred silver full plate with a closed barred visor and midnight blue tattered tabard from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. CRITICAL exploded view with THREE FULLY DISCONNECTED solid islands. Center the armless torso, head, shoulders and ragged cloth tail. Move BOTH floating gauntlet assemblies far outwards so a wide strip of transparent background separates them from torso on each side, no overlap even at shoulders. On viewer left the clenched gauntlet holding the entire vertical sword, on viewer right the other gauntlet behind its tall shield seen from front. Keep blade straight and vertical, broad and substantial. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+    "background": "transparent",
+    "quality": "high",
+    "width": 1280,
+    "height": 1280,
+    "reference_images": [
+      "01a26d5e-df53-7b2c-94b7-fbe3e795df11"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d5e-df53-7b2c-94b7-fbe3e795df11"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d5e-e849-7f97-a065-775411b67b8c",
+    "format": "png",
+    "sha256": "fa101de649f13a38816bef867050f8987f12dc56cbf4c915b8b580877ff2b88b"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:08:13.8665250+00:00"
+}

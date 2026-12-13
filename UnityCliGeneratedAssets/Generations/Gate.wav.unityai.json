@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-sound-effects-v3",
+  "orgId": "20067061194790",
+  "jobId": "01a26d69-6adb-71a9-afe4-808c529612f3",
+  "assetId": "01a26d69-9ce1-78b8-934b-ed46f0da458b",
+  "approval": "yes",
+  "prompt": "Cinematic dark fantasy video game sound effect, detailed realistic foley, clean pristine recording with short stone chamber reflections, no music, no speech. Dungeon stone gate opening, long thunderous scrape, rattling chains then a heavy metallic thunk.",
+  "modelName": "ElevenLabs Sound Effects V3",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Cinematic dark fantasy video game sound effect, detailed realistic foley, clean pristine recording with short stone chamber reflections, no music, no speech. Dungeon stone gate opening, long thunderous scrape, rattling chains then a heavy metallic thunk.",
+    "duration": 3.1,
+    "loop": false,
+    "output_format": "wav"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d69-6adb-71a9-afe4-808c529612f3",
+    "format": "wav",
+    "sha256": "01a8b081f68a4ac29ec2192e33e8985f7c82833e83a7a6bb2aa0294c6ac2fc88"
+  },
+  "pointsCost": 3,
+  "createdAt": "2026-12-13T03:19:30.5389050+00:00"
+}

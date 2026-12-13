@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d6a-b254-71b5-8eb7-46b9ee2198ef",
+  "assetId": "01a26d6b-04f1-7994-9139-695b6e0057d1",
+  "approval": "yes",
+  "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design one ornate tall standing medieval dungeon brazier, wide iron fire bowl with gold brass rim studded with rings and pointed prongs, held up by a stout single ornate carved dark limestone column with wide square base. Black unlit charcoal in the bowl, no flames. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design one ornate tall standing medieval dungeon brazier, wide iron fire bowl with gold brass rim studded with rings and pointed prongs, held up by a stout single ornate carved dark limestone column with wide square base. Black unlit charcoal in the bowl, no flames. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d6a-a971-7484-aa2d-831eafb7ec85"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d6a-a971-7484-aa2d-831eafb7ec85"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d6a-b254-71b5-8eb7-46b9ee2198ef",
+    "format": "png",
+    "sha256": "a605cfcab85c006439cf89ac9982da1ce060021216fdff5e0d8d785cbe019ad2"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:21:02.7901660+00:00"
+}

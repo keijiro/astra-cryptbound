@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d6a-b1a3-7dde-8407-5b05e4a2003a",
+  "assetId": "01a26d6b-0487-731a-9e56-e2dc2b67af54",
+  "approval": "yes",
+  "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design one ornate modular vertical gothic structural support pillar, a dark grey chiseled stone column square in cross section with thick beveled edges, base plinth, decorative fluted shaft with carved gothic arch niches, ornate capital with sculpted gothic acanthus and winged skull relief. Straight, three times taller than wide, top and bottom flat. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design one ornate modular vertical gothic structural support pillar, a dark grey chiseled stone column square in cross section with thick beveled edges, base plinth, decorative fluted shaft with carved gothic arch niches, ornate capital with sculpted gothic acanthus and winged skull relief. Straight, three times taller than wide, top and bottom flat. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d6a-a8d3-7e30-ad74-d9cfc6573d73"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d6a-a8d3-7e30-ad74-d9cfc6573d73"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d6a-b1a3-7dde-8407-5b05e4a2003a",
+    "format": "png",
+    "sha256": "a11d63258941ee5c8d747f4dd77da1524fbdc16dfa08e9ffa6d160948768a4eb"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:21:02.6551610+00:00"
+}

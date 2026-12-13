@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "patina-material",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8d-3b9a-7885-9952-f29d61142a20",
+  "assetId": "01a26d8e-39b2-7b7e-bcd3-84d030b8d941",
+  "approval": "yes",
+  "prompt": "An extremely old, battered, time-worn sunken medieval cobblestone road inside a crumbling dungeon. Square seamless PBR material, photoreal. Dense irregular paving of dark slate grey, hand-quarried black basalt and brown fieldstones roughly roundish square, all different sizes, seven uneven rows, many chipped edges, shattered stone, pebbles, wet puddles in recessed joints, coarse eroded surface all over. Deep expressive cracks and rough heights like rough volcanic rock. Mud, subtle moss, glistening damp grey tones. Flat albedo evenly lit overhead orthographic directly straight down, no shadows.",
+  "modelName": "PATINA Material",
+  "modality": "Texture2d",
+  "params": {
+    "prompt": "An extremely old, battered, time-worn sunken medieval cobblestone road inside a crumbling dungeon. Square seamless PBR material, photoreal. Dense irregular paving of dark slate grey, hand-quarried black basalt and brown fieldstones roughly roundish square, all different sizes, seven uneven rows, many chipped edges, shattered stone, pebbles, wet puddles in recessed joints, coarse eroded surface all over. Deep expressive cracks and rough heights like rough volcanic rock. Mud, subtle moss, glistening damp grey tones. Flat albedo evenly lit overhead orthographic directly straight down, no shadows.",
+    "width": 1536,
+    "height": 1536,
+    "tiling_mode": "both"
+  },
+  "output": {
+    "index": 1,
+    "count": 5,
+    "generationId": "01a26d8d-3b9a-7885-9952-f29d61142a20",
+    "type": "basecolor",
+    "format": "png",
+    "sha256": "34a6f3337ab1be7480843630e1b34371df25cb093cf70925e2117cfd6d906d3e"
+  },
+  "pointsCost": 16,
+  "createdAt": "2026-12-13T03:59:29.7575900+00:00"
+}

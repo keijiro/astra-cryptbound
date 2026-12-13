@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "model3d-tripo-p2",
+  "orgId": "20067061194790",
+  "jobId": "01a26d62-c182-7b1f-8006-b5b4174e9780",
+  "assetId": "01a26d64-84fc-7517-90c9-7af0f9dee8c6",
+  "approval": "yes",
+  "modelName": "Tripo P2",
+  "modality": "Model3d",
+  "params": {
+    "texture_quality": "detailed",
+    "face_limit": 40000,
+    "orientation": "align_image",
+    "pbr": true,
+    "reference_image": "01a26d62-b89f-7b23-b20f-a4e9b65cf664"
+  },
+  "inputs": [
+    {
+      "param": "reference_image",
+      "file": "Warden.png",
+      "assetId": "01a26d62-b89f-7b23-b20f-a4e9b65cf664"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d62-c182-7b1f-8006-b5b4174e9780",
+    "material": {
+      "roughnessMedian": 0.73,
+      "metallicMedian": 0.62,
+      "metalShare": 0.71,
+      "glossyShare": 0.05,
+      "samples": 16714
+    },
+    "faces": {
+      "triangles": 44854,
+      "flipped": 170,
+      "flippedShare": 0.0,
+      "unchecked": 0,
+      "turned": 170
+    },
+    "format": "glb",
+    "sha256": "f54695fad4934034425f21fee0c36c63d4e962a9817fdb11e9e4ff1d56ddbf20"
+  },
+  "pointsCost": 203,
+  "createdAt": "2026-12-13T03:14:03.1784600+00:00"
+}

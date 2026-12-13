@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-bf91-707a-84ba-057ec631aac7",
+  "assetId": "01a26d8d-1045-7ce9-b38a-beb5a7c10683",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A striking spired spray of long, sharp translucent smoky sapphire and aquamarine cave crystals of many different sizes and angles emerging from a single black rock with tiny white frost seams and specks of gold pyrite on the facets. A large hero shard grows vertically in the middle. Clear elegant faceted geometry, natural asymmetry. Saturated, icy blue tones. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A striking spired spray of long, sharp translucent smoky sapphire and aquamarine cave crystals of many different sizes and angles emerging from a single black rock with tiny white frost seams and specks of gold pyrite on the facets. A large hero shard grows vertically in the middle. Clear elegant faceted geometry, natural asymmetry. Saturated, icy blue tones. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-b5e3-7aac-aee7-31eb7f7f1e83"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-b5e3-7aac-aee7-31eb7f7f1e83"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-bf91-707a-84ba-057ec631aac7",
+    "format": "png",
+    "sha256": "70c08566b6374f4a7befeee788aaa6f6e4bf2061559a30d85c9c273feba9395d"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:58:13.8069850+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d66-f999-7ffb-96f5-d50d6c9bd32e",
+  "assetId": "01a26d67-4b3f-7762-abc9-1822f105f14b",
+  "approval": "yes",
+  "prompt": "A perfectly regular 4 by 4 grid sheet of exactly SIXTEEN distinct small isolated antique gold bas relief icons for a dark fantasy game. Transparent background. Each centered within its equal square region with wide padding, all same size. Bold, readable, three dimensional hand painted warm metallic brass highlights, dark bronze shadows, consistent high detail carving. No grid lines, no borders, no frames, no words. Row 1: winged boot, crossed swords, shield, anatomical heart. Row 2: lightning bolt, gauntlet, sunburst, feather. Row 3: skull, blood drop, potion flask, eye. Row 4: crown, hourglass, flame, star crystal. Respect this exact layout. All visible fully in frame, clear gaps.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "A perfectly regular 4 by 4 grid sheet of exactly SIXTEEN distinct small isolated antique gold bas relief icons for a dark fantasy game. Transparent background. Each centered within its equal square region with wide padding, all same size. Bold, readable, three dimensional hand painted warm metallic brass highlights, dark bronze shadows, consistent high detail carving. No grid lines, no borders, no frames, no words. Row 1: winged boot, crossed swords, shield, anatomical heart. Row 2: lightning bolt, gauntlet, sunburst, feather. Row 3: skull, blood drop, potion flask, eye. Row 4: crown, hourglass, flame, star crystal. Respect this exact layout. All visible fully in frame, clear gaps.",
+    "width": 1600,
+    "height": 1600,
+    "quality": "high",
+    "background": "transparent"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d66-f999-7ffb-96f5-d50d6c9bd32e",
+    "format": "png",
+    "sha256": "ddf0d324e30e70186bbb71cc2b9973381d663d6afb9d74afd8055bf6cbda0c26"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:16:58.7610630+00:00"
+}

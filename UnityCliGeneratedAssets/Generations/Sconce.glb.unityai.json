@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "model3d-tripo-p2",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8e-80d9-747a-b4d6-655897661e26",
+  "assetId": "01a26d8f-8be6-7448-aedf-4b0643d64f1f",
+  "approval": "yes",
+  "modelName": "Tripo P2",
+  "modality": "Model3d",
+  "params": {
+    "texture_quality": "detailed",
+    "face_limit": 9300,
+    "orientation": "align_image",
+    "pbr": true,
+    "reference_image": "01a26d8e-77b3-7ee5-84a7-c37cfd49afae"
+  },
+  "inputs": [
+    {
+      "param": "reference_image",
+      "file": "Sconce.png",
+      "assetId": "01a26d8e-77b3-7ee5-84a7-c37cfd49afae"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8e-80d9-747a-b4d6-655897661e26",
+    "material": {
+      "roughnessMedian": 0.62,
+      "metallicMedian": 0.36,
+      "metalShare": 0.19,
+      "glossyShare": 0.0,
+      "samples": 6647
+    },
+    "faces": {
+      "triangles": 9403,
+      "flipped": 67,
+      "flippedShare": 0.01,
+      "unchecked": 0,
+      "turned": 67
+    },
+    "format": "glb",
+    "sha256": "5e61a1a02a12d86e9ac5a6a26ea3ceb744afcd7b0e5f615dbcd306a474fa769d"
+  },
+  "pointsCost": 203,
+  "createdAt": "2026-12-13T04:01:02.1849450+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-358d-799f-9c16-0c281d0809e9",
+  "assetId": "01a26d8c-9b9e-7a2e-8245-16122f646904",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. Twisted blackthorn tree roots and huge reaching gnarled woody briars, some dark blood-red rose blooms and a few deep red leaves, wrapping around a shattered pale stone gothic column, with fallen rocks and moss at its foot, tall vertical, intricate chunky silhouette. Thick ancient roots and spiralling thorny branches dominate the design. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. Twisted blackthorn tree roots and huge reaching gnarled woody briars, some dark blood-red rose blooms and a few deep red leaves, wrapping around a shattered pale stone gothic column, with fallen rocks and moss at its foot, tall vertical, intricate chunky silhouette. Thick ancient roots and spiralling thorny branches dominate the design. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-2c2d-734b-890d-085ef438e3ca"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-2c2d-734b-890d-085ef438e3ca"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-358d-799f-9c16-0c281d0809e9",
+    "format": "png",
+    "sha256": "a238066f0ebcdbaddb6ad95630e6f7b55a5474d2d013f6abf387007a392c552e"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:57:43.4001470+00:00"
+}

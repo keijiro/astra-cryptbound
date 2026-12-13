@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "model3d-tripo-p2",
+  "orgId": "20067061194790",
+  "jobId": "01a26d90-4357-7aeb-bcee-ac783bd3667d",
+  "assetId": "01a26d91-8bbf-748c-b310-6ee0977c6213",
+  "approval": "yes",
+  "modelName": "Tripo P2",
+  "modality": "Model3d",
+  "params": {
+    "texture_quality": "detailed",
+    "face_limit": 13700,
+    "orientation": "align_image",
+    "pbr": true,
+    "reference_image": "01a26d90-3822-7066-9ca5-ca77a898632c"
+  },
+  "inputs": [
+    {
+      "param": "reference_image",
+      "file": "Caldera.png",
+      "assetId": "01a26d90-3822-7066-9ca5-ca77a898632c"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d90-4357-7aeb-bcee-ac783bd3667d",
+    "material": {
+      "roughnessMedian": 0.41,
+      "metallicMedian": 0.01,
+      "metalShare": 0.0,
+      "glossyShare": 0.13,
+      "samples": 19077
+    },
+    "faces": {
+      "triangles": 14468,
+      "flipped": 0,
+      "flippedShare": 0.0,
+      "unchecked": 0,
+      "turned": 0
+    },
+    "format": "glb",
+    "sha256": "7a769300d3d3a8c4dacf32958f24e3f5473f12242425f0e5e41a22e48ad8d31a"
+  },
+  "pointsCost": 203,
+  "createdAt": "2026-12-13T04:03:13.1570090+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "model3d-tripo-p2",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8e-8031-750e-81e0-9cc167f8e9cb",
+  "assetId": "01a26d90-0771-73eb-a8c2-3ac899107f1a",
+  "approval": "yes",
+  "modelName": "Tripo P2",
+  "modality": "Model3d",
+  "params": {
+    "texture_quality": "detailed",
+    "face_limit": 21000,
+    "orientation": "align_image",
+    "pbr": true,
+    "reference_image": "01a26d8e-779b-7ff8-847e-0aa0e3e9b16d"
+  },
+  "inputs": [
+    {
+      "param": "reference_image",
+      "file": "Thorns.png",
+      "assetId": "01a26d8e-779b-7ff8-847e-0aa0e3e9b16d"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8e-8031-750e-81e0-9cc167f8e9cb",
+    "material": {
+      "roughnessMedian": 0.95,
+      "metallicMedian": 0.01,
+      "metalShare": 0.0,
+      "glossyShare": 0.0,
+      "samples": 15071
+    },
+    "faces": {
+      "triangles": 21238,
+      "flipped": 80,
+      "flippedShare": 0.0,
+      "unchecked": 0,
+      "turned": 80
+    },
+    "format": "glb",
+    "sha256": "70b31e3b062536281c6342448b856e59c13655bdb1f9a95df2a0a7d0020dd282"
+  },
+  "pointsCost": 203,
+  "createdAt": "2026-12-13T04:01:33.4868700+00:00"
+}

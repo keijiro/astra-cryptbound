@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "model3d-tripo-p2",
+  "orgId": "20067061194790",
+  "jobId": "01a26d6b-2d52-7388-92b0-9554cb4ccee8",
+  "assetId": "01a26d6c-c957-7efc-b9d8-672c34af3fae",
+  "approval": "yes",
+  "modelName": "Tripo P2",
+  "modality": "Model3d",
+  "params": {
+    "texture_quality": "detailed",
+    "face_limit": 9200,
+    "orientation": "align_image",
+    "pbr": true,
+    "reference_image": "01a26d6b-2456-79bb-bdbf-5db1ea10369f"
+  },
+  "inputs": [
+    {
+      "param": "reference_image",
+      "file": "Relics.png",
+      "assetId": "01a26d6b-2456-79bb-bdbf-5db1ea10369f"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d6b-2d52-7388-92b0-9554cb4ccee8",
+    "material": {
+      "roughnessMedian": 0.81,
+      "metallicMedian": 0.03,
+      "metalShare": 0.0,
+      "glossyShare": 0.03,
+      "samples": 10594
+    },
+    "faces": {
+      "triangles": 8469,
+      "flipped": 14,
+      "flippedShare": 0.0,
+      "unchecked": 0,
+      "turned": 14
+    },
+    "format": "glb",
+    "sha256": "0458efe3a9d705de88f7627ece44069c9619f7345f9aaaa6db6c5a89d30598e9"
+  },
+  "pointsCost": 203,
+  "createdAt": "2026-12-13T03:23:04.8899790+00:00"
+}

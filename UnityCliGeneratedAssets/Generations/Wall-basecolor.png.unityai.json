@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "patina-material",
+  "orgId": "20067061194790",
+  "jobId": "01a26d66-fa4e-75da-9290-bd85912c3935",
+  "assetId": "01a26d67-e554-7c82-ade6-a165292ee224",
+  "approval": "yes",
+  "prompt": "Square seamless tileable PBR texture, Dark charcoal grey weathered medieval stone castle wall, rough-hewn chunky large uneven rectangular blocks of broken granite masonry, very chiseled rocky surface with cracks and divots, moss and mineral stains. Deep black mortar gaps. Ancient grungy dungeon ashlar. Historic weathered medieval castle dungeon photoreal AAA surface material, evenly lit, true top down orthographic, flat albedo no cast shadows.",
+  "modelName": "PATINA Material",
+  "modality": "Texture2d",
+  "params": {
+    "prompt": "Square seamless tileable PBR texture, Dark charcoal grey weathered medieval stone castle wall, rough-hewn chunky large uneven rectangular blocks of broken granite masonry, very chiseled rocky surface with cracks and divots, moss and mineral stains. Deep black mortar gaps. Ancient grungy dungeon ashlar. Historic weathered medieval castle dungeon photoreal AAA surface material, evenly lit, true top down orthographic, flat albedo no cast shadows.",
+    "width": 1536,
+    "height": 1536,
+    "tiling_mode": "both"
+  },
+  "output": {
+    "index": 1,
+    "count": 5,
+    "generationId": "01a26d66-fa4e-75da-9290-bd85912c3935",
+    "type": "basecolor",
+    "format": "png",
+    "sha256": "15c7b6c66f6eba7118d60e561623c0d2bae44b3025a9883944458afd438398d2"
+  },
+  "pointsCost": 16,
+  "createdAt": "2026-12-13T03:17:37.8530330+00:00"
+}

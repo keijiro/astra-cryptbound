@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "patina-material",
+  "orgId": "20067061194790",
+  "jobId": "01a26d61-7526-7a27-aebc-595109af56e1",
+  "assetId": "01a26d62-4a3e-76ff-8015-d4e60966f4cd",
+  "approval": "yes",
+  "prompt": "Square seamless tileable PBR texture, damp grey flagstones paving, four horizontal courses of irregular sized large rectangular thick chiseled blocks of limestone, beveled eroded edges, dark recessed thin cracks between the uneven large slabs, patches of wetness and micro scratches, varied grey tones. Historic weathered medieval castle dungeon photoreal AAA surface material, evenly lit, true top down orthographic, flat albedo no cast shadows.",
+  "modelName": "PATINA Material",
+  "modality": "Texture2d",
+  "params": {
+    "prompt": "Square seamless tileable PBR texture, damp grey flagstones paving, four horizontal courses of irregular sized large rectangular thick chiseled blocks of limestone, beveled eroded edges, dark recessed thin cracks between the uneven large slabs, patches of wetness and micro scratches, varied grey tones. Historic weathered medieval castle dungeon photoreal AAA surface material, evenly lit, true top down orthographic, flat albedo no cast shadows.",
+    "width": 1536,
+    "height": 1536,
+    "tiling_mode": "both"
+  },
+  "output": {
+    "index": 1,
+    "count": 5,
+    "generationId": "01a26d61-7526-7a27-aebc-595109af56e1",
+    "type": "basecolor",
+    "format": "png",
+    "sha256": "e6bddc553452cb97666892772b3e049383b26d2ac0f085e9e7af6094bc005b7d"
+  },
+  "pointsCost": 16,
+  "createdAt": "2026-12-13T03:11:31.4370890+00:00"
+}

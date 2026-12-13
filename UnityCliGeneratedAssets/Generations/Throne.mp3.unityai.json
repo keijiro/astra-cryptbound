@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-music-v2-5",
+  "orgId": "20067061194790",
+  "jobId": "01a26d69-b93c-7247-9228-1563e0b6c696",
+  "assetId": "01a26d69-ff83-7640-90e9-f9aa4cb80984",
+  "approval": "yes",
+  "prompt": "Instrumental original dark fantasy orchestral dungeon crawler game score. Recurring four note descending motif D C A G in D minor. No vocals or speech. Wide high fidelity dynamic stereo. Boss fight. Roaring war horns, 146 BPM pounding layered cinematic drums, savage syncopated low strings, brass stabs, racing intricate violin ostinato, dire and brutal high energy, climactic but darkly melodic. Immediately explosive dramatic opening. Continual tension.",
+  "modelName": "ElevenLabs Music v2.5",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Instrumental original dark fantasy orchestral dungeon crawler game score. Recurring four note descending motif D C A G in D minor. No vocals or speech. Wide high fidelity dynamic stereo. Boss fight. Roaring war horns, 146 BPM pounding layered cinematic drums, savage syncopated low strings, brass stabs, racing intricate violin ostinato, dire and brutal high energy, climactic but darkly melodic. Immediately explosive dramatic opening. Continual tension.",
+    "duration_seconds": 96,
+    "force_instrumental": true,
+    "output_format": "mp3_48000_240"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d69-b93c-7247-9228-1563e0b6c696",
+    "format": "mp3",
+    "sha256": "577bb751d1605e4716f81bcd21545c170b1133c0e0b8ee421d2f511f96aa5437"
+  },
+  "pointsCost": 52,
+  "createdAt": "2026-12-13T03:19:55.7500500+00:00"
+}

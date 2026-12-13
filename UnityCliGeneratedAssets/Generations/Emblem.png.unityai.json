@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8d-4679-74cb-8049-a65c974df2c1",
+  "assetId": "01a26d8d-addf-73ea-af5e-beaf1cb11b44",
+  "approval": "yes",
+  "prompt": "Design an original, premium video game app icon in a square. In the center a three-quarter bust of the silver medieval knight on the top left of this reference. Enlarge the helmet to fill the icon. Glowing ice blue eyes behind the visor, warm orange firelight glinting on the pointed silver helm with gold rims. A few curling wisps of bright cobalt flame around the neck and shoulders. Deep dark navy to black background with fine floating embers, set inside a square with subtly rounded corners and thin inlaid bright gold border like an ornate manuscript binding. A single bright gold four pointed star gem at the bottom. Crisp, sculpted metal relief with strong simple shapes, bold contrast, centered, edge to edge composition. No words, letters, text, logos, other subjects or outer shadow. Transparent outside rounded corners.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Design an original, premium video game app icon in a square. In the center a three-quarter bust of the silver medieval knight on the top left of this reference. Enlarge the helmet to fill the icon. Glowing ice blue eyes behind the visor, warm orange firelight glinting on the pointed silver helm with gold rims. A few curling wisps of bright cobalt flame around the neck and shoulders. Deep dark navy to black background with fine floating embers, set inside a square with subtly rounded corners and thin inlaid bright gold border like an ornate manuscript binding. A single bright gold four pointed star gem at the bottom. Crisp, sculpted metal relief with strong simple shapes, bold contrast, centered, edge to edge composition. No words, letters, text, logos, other subjects or outer shadow. Transparent outside rounded corners.",
+    "quality": "high",
+    "width": 1024,
+    "height": 1024,
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8d-3d18-7dfb-af26-d7f109127ca5"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d8d-3d18-7dfb-af26-d7f109127ca5"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8d-4679-74cb-8049-a65c974df2c1",
+    "format": "png",
+    "sha256": "af70f76f5e9e2a0d4b70a28993b8f24f6b3b4b688fe2f391fe175dfe9fc55f14"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:58:54.7655000+00:00"
+}

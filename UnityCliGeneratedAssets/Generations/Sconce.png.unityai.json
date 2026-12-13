@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-38d4-71b9-971f-06c732f9e7f1",
+  "assetId": "01a26d8c-82ad-7fc4-bda3-7999fde344a5",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A small gothic medieval bronze wall sconce from the torchlit crypt. A single ornate, rounded blackened iron torch basket with four tall gold rimmed spiked iron prongs around a heap of dark unlit coals. Held in front on a stout scrolled bracket with a long, ornate bronze shield-shaped wall mounting plate and a tiny cast skull boss. The top basket is open, dark, unlit. NO flame. Front view with about 20 degree angle to show depth. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A small gothic medieval bronze wall sconce from the torchlit crypt. A single ornate, rounded blackened iron torch basket with four tall gold rimmed spiked iron prongs around a heap of dark unlit coals. Held in front on a stout scrolled bracket with a long, ornate bronze shield-shaped wall mounting plate and a tiny cast skull boss. The top basket is open, dark, unlit. NO flame. Front view with about 20 degree angle to show depth. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-2beb-71e8-a358-1b83a0397402"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-2beb-71e8-a358-1b83a0397402"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-38d4-71b9-971f-06c732f9e7f1",
+    "format": "png",
+    "sha256": "5389f51fca3352cb4121a98848ab74bec81e806730cf157c10892c42632ca799"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:57:37.7445690+00:00"
+}

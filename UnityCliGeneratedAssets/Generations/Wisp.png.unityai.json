@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d61-2816-732f-8de4-82b6f2101480",
+  "assetId": "01a26d61-8418-763a-bee9-b0846743428f",
+  "approval": "yes",
+  "prompt": "Isolate and redraw JUST lower left GHOST with a deep empty black hood, cold blue glowing eyes, dusty grey and deep blue torn robes and two clawed ghostly hands, hanging chains with iron rectangular amulets from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. One single contiguous detailed sculpture including the spectral claws, bring the robes to sharp staggered points. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Isolate and redraw JUST lower left GHOST with a deep empty black hood, cold blue glowing eyes, dusty grey and deep blue torn robes and two clawed ghostly hands, hanging chains with iron rectangular amulets from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. One single contiguous detailed sculpture including the spectral claws, bring the robes to sharp staggered points. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+    "background": "transparent",
+    "quality": "high",
+    "width": 1280,
+    "height": 1280,
+    "reference_images": [
+      "01a26d61-1f28-7f6a-8bb3-aa4081b035c1"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d61-1f28-7f6a-8bb3-aa4081b035c1"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d61-2816-732f-8de4-82b6f2101480",
+    "format": "png",
+    "sha256": "370fd0e2968347475baea1af99bf69f9d2c450b8eab45bad3fa4a2a21841d8a5"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:10:40.2037950+00:00"
+}

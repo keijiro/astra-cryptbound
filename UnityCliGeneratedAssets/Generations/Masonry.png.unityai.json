@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d6a-b1b6-7221-9017-cbc10706e0a7",
+  "assetId": "01a26d6b-0b04-7aa2-bc68-e01413cb5bd0",
+  "approval": "yes",
+  "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design a tight low mound of broken weathered masonry blocks of various sizes from a collapsed wall and loose rubble, cracked rough charcoal grey granite and bits of ornate carved gothic stone trim and jagged fine rock shards scattered around base. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design a tight low mound of broken weathered masonry blocks of various sizes from a collapsed wall and loose rubble, cracked rough charcoal grey granite and bits of ornate carved gothic stone trim and jagged fine rock shards scattered around base. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d6a-a8d3-72e5-9d60-da3141665caa"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d6a-a8d3-72e5-9d60-da3141665caa"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d6a-b1b6-7221-9017-cbc10706e0a7",
+    "format": "png",
+    "sha256": "c92a07a63bd76b5453c2fd57445065e7f00b7a16b254ecda79f391bffcbc9f9d"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:21:04.0512980+00:00"
+}

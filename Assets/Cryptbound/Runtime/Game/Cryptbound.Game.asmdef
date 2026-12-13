@@ -1,0 +1,5 @@
+{
+    "name": "Cryptbound.Game",
+    "rootNamespace": "Cryptbound",
+    "noEngineReferences": true
+}

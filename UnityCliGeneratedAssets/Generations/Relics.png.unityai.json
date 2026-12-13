@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d65-5873-7d10-8578-6083cc6cd0fb",
+  "assetId": "01a26d65-a7e5-767d-b61e-11c357feb0e2",
+  "approval": "yes",
+  "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design a single decorative clutter cluster with one upright medieval wooden oak barrel with thick riveted iron bands, one smaller closed square shipping crate in front to one side, a red-brown clay amphora on the other side. Touching, composition triangular, a few small loose broken terracotta shards in front. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "One standalone asset in the style of a premium dark fantasy 3D videogame dungeon based on the supplied crypt reference. Isolate and design a single decorative clutter cluster with one upright medieval wooden oak barrel with thick riveted iron bands, one smaller closed square shipping crate in front to one side, a red-brown clay amphora on the other side. Touching, composition triangular, a few small loose broken terracotta shards in front. AAA quality detailed believable sculpt, beautifully aged PBR material with exquisite fine surface patina. Game model reference, fully in frame. Orthographic front view at eye level, bright soft even neutral diffuse daylight. No pedestal or ground plane, no cast shadows, no environment, FX, glow, labels or text, isolated on transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d65-4f9e-7ffe-8f4b-eb7ba19ba5c3"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d65-4f9e-7ffe-8f4b-eb7ba19ba5c3"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d65-5873-7d10-8578-6083cc6cd0fb",
+    "format": "png",
+    "sha256": "632da8bd139e600682ac824eabca0822472fd6651f11901b206f584f554e43d1"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:15:11.5609470+00:00"
+}

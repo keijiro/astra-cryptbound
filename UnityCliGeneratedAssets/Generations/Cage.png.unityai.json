@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-bf67-7df9-a858-e65e9ea08b44",
+  "assetId": "01a26d8d-09a8-729b-bae8-28229713ab78",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A large executioner's empty black iron gibbet suspended from one short thick chain, slightly tapering cylindrical cage with elongated curved bars, corroded rivets, barrel bands wrapped around the base and top, a gothic bell-shaped dome supporting the closed hook for hanging. Entire object complete, metal only, no occupants. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A large executioner's empty black iron gibbet suspended from one short thick chain, slightly tapering cylindrical cage with elongated curved bars, corroded rivets, barrel bands wrapped around the base and top, a gothic bell-shaped dome supporting the closed hook for hanging. Entire object complete, metal only, no occupants. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-b66f-791d-8d53-ef036d30f64e"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-b66f-791d-8d53-ef036d30f64e"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-bf67-7df9-a858-e65e9ea08b44",
+    "format": "png",
+    "sha256": "89da9384e1d8c5c3861bcd8b3bfa8cdaf91f74e7e981da5bc247c1a124b6eb14"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:58:12.1791830+00:00"
+}

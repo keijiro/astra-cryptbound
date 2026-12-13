@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d60-505c-7e5d-8b38-b9fa2b09f2c4",
+  "assetId": "01a26d60-ba57-74fe-a287-00118fa8184d",
+  "approval": "yes",
+  "prompt": "Isolate and redraw JUST rightmost in top row GOLEM made from angular granite with golden glowing seams and a circular radiant amber reactor in its chest from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. Make exactly THREE separate solid objects. Armless upper torso with big pauldron stones and head and amber core together as central island, plus two HUGE detached stone clenched fists at sides at waist height, each a separate floating island with warm golden fissures. Leave generous clear transparent gaps between fists and body. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Isolate and redraw JUST rightmost in top row GOLEM made from angular granite with golden glowing seams and a circular radiant amber reactor in its chest from the reference sheet, retaining the precise design, palette, proportions, silhouette and high end dark fantasy hand-painted textured 3D art. One floating upper body specter only, front elevation, perfectly straight on, upright, neutral soft studio light. No legs. Make exactly THREE separate solid objects. Armless upper torso with big pauldron stones and head and amber core together as central island, plus two HUGE detached stone clenched fists at sides at waist height, each a separate floating island with warm golden fissures. Leave generous clear transparent gaps between fists and body. Clear solid edges, entirely in frame including tips, with breathing room. No effects, haze, aura, loose debris, shadow, floor, text, symbols outside the body, labels or other characters. Transparent background.",
+    "background": "transparent",
+    "quality": "high",
+    "width": 1280,
+    "height": 1280,
+    "reference_images": [
+      "01a26d60-4738-7ca7-aafb-abebadd3649b"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d60-4738-7ca7-aafb-abebadd3649b"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d60-505c-7e5d-8b38-b9fa2b09f2c4",
+    "format": "png",
+    "sha256": "4638439ef3a22cc39e080656d1ba56c1b85fca70ffa8edc22801494b98e7d50a"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:09:47.7789730+00:00"
+}

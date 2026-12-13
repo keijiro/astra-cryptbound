@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d8c-bf6c-725c-9c6a-8323f120372c",
+  "assetId": "01a26d8d-1e8a-7e25-b845-fa8829a55fa7",
+  "approval": "yes",
+  "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A monumental golden gothic round sunburst disc above a freestanding carved dark stone obelisk with pointed flying buttresses. The golden sun has an embossed serene closed-eyed mask on a solid, large gold disk, and a dozen sculpted long tapered spear-shaped golden rays around it forming its proud silhouette. The monument has a strong flat stone base and is adorned with red banners trimmed in gold. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Make an isolated 3D asset concept in the rich dark fantasy style of the reference, which is for art direction only. One object, entirely in frame. A monumental golden gothic round sunburst disc above a freestanding carved dark stone obelisk with pointed flying buttresses. The golden sun has an embossed serene closed-eyed mask on a solid, large gold disk, and a dozen sculpted long tapered spear-shaped golden rays around it forming its proud silhouette. The monument has a strong flat stone base and is adorned with red banners trimmed in gold. Game ready AAA model reference, exquisitely aged true-to-life surface materials. Orthographic front view, minimal distortion, neutral, clearly lit museum diffuse light. No environment or separate ground plane, text or cast shadows. Clean isolated silhouette, transparent background.",
+    "quality": "high",
+    "background": "transparent",
+    "reference_images": [
+      "01a26d8c-b67f-7447-bfd8-c1af7a00c9cc"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d8c-b67f-7447-bfd8-c1af7a00c9cc"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d8c-bf6c-725c-9c6a-8323f120372c",
+    "format": "png",
+    "sha256": "3589843cfc6538a6218a7ab822bde9f243fa7a107bb18894a34cba1e7b06c201"
+  },
+  "pointsCost": 12,
+  "createdAt": "2026-12-13T03:58:17.4535200+00:00"
+}
