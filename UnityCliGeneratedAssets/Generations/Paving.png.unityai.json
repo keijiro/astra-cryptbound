@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "scenario-texture",
+  "orgId": "20067061194790",
+  "jobId": "01a26d32-3d8e-72d8-958d-84f785e1a985",
+  "assetId": "01a26d33-b3b6-710d-a9b8-f36bd063d880",
+  "approval": "yes",
+  "prompt": "Orthographic overhead seamless medieval dungeon ground of large worn irregular square and rectangular stone floor flagstones. Heavy beveled chipped edges, thin black crevices, damp scratched uneven smooth slate dark grey, realistic, evenly lit, tightly fitted staggered rows, about five tiles across",
+  "modelName": "Scenario Texture",
+  "modality": "Texture2d",
+  "params": {
+    "prompt": "Orthographic overhead seamless medieval dungeon ground of large worn irregular square and rectangular stone floor flagstones. Heavy beveled chipped edges, thin black crevices, damp scratched uneven smooth slate dark grey, realistic, evenly lit, tightly fitted staggered rows, about five tiles across",
+    "erase_seam": true
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d32-3d8e-72d8-958d-84f785e1a985",
+    "format": "png",
+    "sha256": "a4e2c340dfc830532913575996ccfdc033a62acc32376d0345ecfb12ca49c944"
+  },
+  "pointsCost": 29,
+  "createdAt": "2026-12-13T02:20:37.6424150+00:00"
+}

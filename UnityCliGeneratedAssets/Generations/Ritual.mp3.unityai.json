@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-music-v2-5",
+  "orgId": "20067061194790",
+  "jobId": "01a26d31-dc3a-79c8-ab40-652a50a3ae8c",
+  "assetId": "01a26d32-11f1-7b29-adc2-d1f35bb184e5",
+  "approval": "yes",
+  "prompt": "Loopable instrumental dark fantasy dungeon game score. D minor. Monumental relentless boss battle. Huge cathedral organ, pounding taiko rhythm, tense baroque strings, brass, devastating orchestral accents. Immersive cinematic mix. No vocals.",
+  "modelName": "ElevenLabs Music v2.5",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Loopable instrumental dark fantasy dungeon game score. D minor. Monumental relentless boss battle. Huge cathedral organ, pounding taiko rhythm, tense baroque strings, brass, devastating orchestral accents. Immersive cinematic mix. No vocals.",
+    "duration_seconds": 64,
+    "force_instrumental": true
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d31-dc3a-79c8-ab40-652a50a3ae8c",
+    "format": "mp3",
+    "sha256": "75cb6839549dbfa1675db5c2705e19e40e3d21c09a6f1dcffd7f404c9432a401"
+  },
+  "pointsCost": 52,
+  "createdAt": "2026-12-13T02:18:50.7692690+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d2f-d828-75e0-b3a1-55f634d0e029",
+  "assetId": "01a26d30-363c-74aa-98a6-4f67a3132ddc",
+  "approval": "yes",
+  "prompt": "Generate ONE cutout game sprite kit on TRANSPARENT. Match the intricate realistic dark fantasy painterly metal, chipped steel, bronze studs and silhouette from the PLAYER top left of reference. Show the PLAYER from BEHIND, rear view facing away into distance, silver plate armor knight, blue torn cloth and wisps of electric blue fire below, no legs. Exactly THREE SEPARATE non touching floating pieces aligned horizontally with big empty gaps. LEFT quarter: back view of single large pointed kite shield, weathered steel outside face with riveted gold trim, slightly angled. CENTER half: large back view of armored upper body including helmet, pauldrons and tattered cloth waist only, NO arms NO hands NO weapons. RIGHT quarter: one isolated steel armored gauntlet gripping a long straight silver sword pointing vertically up with golden crossguard. No shadows, no ground, no lettering, no other objects. Fill canvas height with clear margins. Warm torchlight rim from left and blue rim on right. Sharp fine detail.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Generate ONE cutout game sprite kit on TRANSPARENT. Match the intricate realistic dark fantasy painterly metal, chipped steel, bronze studs and silhouette from the PLAYER top left of reference. Show the PLAYER from BEHIND, rear view facing away into distance, silver plate armor knight, blue torn cloth and wisps of electric blue fire below, no legs. Exactly THREE SEPARATE non touching floating pieces aligned horizontally with big empty gaps. LEFT quarter: back view of single large pointed kite shield, weathered steel outside face with riveted gold trim, slightly angled. CENTER half: large back view of armored upper body including helmet, pauldrons and tattered cloth waist only, NO arms NO hands NO weapons. RIGHT quarter: one isolated steel armored gauntlet gripping a long straight silver sword pointing vertically up with golden crossguard. No shadows, no ground, no lettering, no other objects. Fill canvas height with clear margins. Warm torchlight rim from left and blue rim on right. Sharp fine detail.",
+    "background": "transparent",
+    "width": 1536,
+    "height": 1024,
+    "reference_images": [
+      "01a26d2f-cf1d-79d8-8db4-5c3d1094d5c6"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d2f-cf1d-79d8-8db4-5c3d1094d5c6"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d2f-d828-75e0-b3a1-55f634d0e029",
+    "format": "png",
+    "sha256": "0a8b116b3ad33b2c5dbb947fa304fe9774ae27c1cbab2942564bd924f447ba9d"
+  },
+  "pointsCost": 7,
+  "createdAt": "2026-12-13T02:16:48.9865730+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d31-5afa-7d85-ba76-810286b36f9c",
+  "assetId": "01a26d31-bcc8-7321-9d86-40845b760a25",
+  "approval": "yes",
+  "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Skeleton from top row second character with brown rags and weathered scale mail, skull with glowing amber eye sockets. Wooden shield, chipped steel curved blade. THREE separate cutouts in a horizontal row. LEFT quarter one detached armored fist holding a vertical sword pointing straight up. CENTER half front facing floating upper body, including shoulder pauldrons, tattered trailing cloak instead of legs, no arms, no hands, no weapons. RIGHT quarter one isolated kite shield outer face.  Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Skeleton from top row second character with brown rags and weathered scale mail, skull with glowing amber eye sockets. Wooden shield, chipped steel curved blade. THREE separate cutouts in a horizontal row. LEFT quarter one detached armored fist holding a vertical sword pointing straight up. CENTER half front facing floating upper body, including shoulder pauldrons, tattered trailing cloak instead of legs, no arms, no hands, no weapons. RIGHT quarter one isolated kite shield outer face.  Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+    "background": "transparent",
+    "width": 1536,
+    "height": 1024,
+    "reference_images": [
+      "01a26d31-5203-7c30-add9-ef6d0181a287"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d31-5203-7c30-add9-ef6d0181a287"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d31-5afa-7d85-ba76-810286b36f9c",
+    "format": "png",
+    "sha256": "2fef5b400deb7e6c35153766a4f7b9809a12410c7b454faf3464b104fcc54be9"
+  },
+  "pointsCost": 7,
+  "createdAt": "2026-12-13T02:18:28.9624490+00:00"
+}

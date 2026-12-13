@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "elevenlabs-music-v2-5",
+  "orgId": "20067061194790",
+  "jobId": "01a26d31-ddaf-70d6-8695-d4da66f0dcd1",
+  "assetId": "01a26d32-39b4-78cc-a97c-f854e19f9b7d",
+  "approval": "yes",
+  "prompt": "Loopable instrumental dark fantasy dungeon game score. D minor. Brooding slow pulse, very atmospheric eerie bowed strings, low medieval drums, sparse distant bells and haunting lute motif, gradually intensifying ostinato, restrained and menacing. Immersive cinematic mix. No vocals.",
+  "modelName": "ElevenLabs Music v2.5",
+  "modality": "Sound",
+  "params": {
+    "prompt": "Loopable instrumental dark fantasy dungeon game score. D minor. Brooding slow pulse, very atmospheric eerie bowed strings, low medieval drums, sparse distant bells and haunting lute motif, gradually intensifying ostinato, restrained and menacing. Immersive cinematic mix. No vocals.",
+    "duration_seconds": 100,
+    "force_instrumental": true
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d31-ddaf-70d6-8695-d4da66f0dcd1",
+    "format": "mp3",
+    "sha256": "cb6355e8222fc65b19918aa7da11fd5af7bdf912e692961445c50951708d948c"
+  },
+  "pointsCost": 52,
+  "createdAt": "2026-12-13T02:19:00.3550200+00:00"
+}

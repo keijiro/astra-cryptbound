@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d3c-fe73-76a6-8676-d16a744bde09",
+  "assetId": "01a26d3d-5099-7946-b2b3-5cd46b0a6013",
+  "approval": "yes",
+  "prompt": "Game icon atlas with exactly 15 different gold emblems arranged on a precise FIVE columns by THREE rows grid. Each individual square cell has a small gold embossed heraldic silhouette, rich polished golden highlights and black engraving lines, dark fantasy gothic medieval illuminated manuscript style, simple bold graphic. Large consistent padding. Transparent background. No frames, no labels, no text. ROW ONE left to right: winged boot, crossed swords, single sword, shield, open eye. ROW TWO: lightning bolt, heart, spear, armored helmet, skull. ROW THREE: crescent cleave, target ring, fist, green leaf, flaming sun. Each object under 70 percent of its cell width and height.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Game icon atlas with exactly 15 different gold emblems arranged on a precise FIVE columns by THREE rows grid. Each individual square cell has a small gold embossed heraldic silhouette, rich polished golden highlights and black engraving lines, dark fantasy gothic medieval illuminated manuscript style, simple bold graphic. Large consistent padding. Transparent background. No frames, no labels, no text. ROW ONE left to right: winged boot, crossed swords, single sword, shield, open eye. ROW TWO: lightning bolt, heart, spear, armored helmet, skull. ROW THREE: crescent cleave, target ring, fist, green leaf, flaming sun. Each object under 70 percent of its cell width and height.",
+    "width": 1600,
+    "height": 960,
+    "background": "transparent"
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d3c-fe73-76a6-8676-d16a744bde09",
+    "format": "png",
+    "sha256": "ae42739617a70337e910ba17f4ae914b36523e55d3513a8c0e44fb0b37e12c63"
+  },
+  "pointsCost": 6,
+  "createdAt": "2026-12-13T02:31:07.3388860+00:00"
+}

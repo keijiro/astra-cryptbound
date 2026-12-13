@@ -1,0 +1,46 @@
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+
+/GeneratedAssets
+/UnityCliGeneratedAssets/Logs/
+/Library
+/Logs
+/Recordings
+/Temp
+/UIElementsSchema
+/UserSettings
+
+/.utmp
+/mono_crash.*.json
+/Xcode
+/Web
+
+/*.app
+/*.exe
+/*.apk
+/*.tgz
+/*_DoNotShip
+/*_BackUpThisFolder_ButDontShipItWithYourGame
+
+# Local agent skills
+/.agents/skills
+/.claude/skills/
+
+# IDE files and Unity-generated solutions
+/.idea/
+/.vs/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.user
+/*.unityproj
+
+# Local builds and diagnostics
+/Build/
+/Builds/
+/obj/
+/MemoryCaptures/
+/TestResults*.xml

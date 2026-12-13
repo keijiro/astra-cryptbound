@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d31-5c50-7806-8cf1-69775e9e05d1",
+  "assetId": "01a26d31-c234-74c5-afd3-175ee984097e",
+  "approval": "yes",
+  "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Only the PLAYER from this picture, seen FROM BEHIND facing slightly to right as in reference, back of smooth closed helmet with crest, no visible visor or face, steel back plate with leather straps crossing the back. SINGLE floating torso with pauldrons and tattered midnight blue cloth with electric blue flame wisps below. NO arms, NO hands, NO sword, NO shield, NO legs. Remove dungeon and all enemies. Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Only the PLAYER from this picture, seen FROM BEHIND facing slightly to right as in reference, back of smooth closed helmet with crest, no visible visor or face, steel back plate with leather straps crossing the back. SINGLE floating torso with pauldrons and tattered midnight blue cloth with electric blue flame wisps below. NO arms, NO hands, NO sword, NO shield, NO legs. Remove dungeon and all enemies. Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+    "background": "transparent",
+    "width": 1024,
+    "height": 1024,
+    "reference_images": [
+      "01a26d31-536e-74e8-b523-903888813698"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d31-536e-74e8-b523-903888813698"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d31-5c50-7806-8cf1-69775e9e05d1",
+    "format": "png",
+    "sha256": "35e227120110d4c990a6a862dc8749774f1a9803473fd3c13e338067d6a213fb"
+  },
+  "pointsCost": 7,
+  "createdAt": "2026-12-13T02:18:29.9648500+00:00"
+}

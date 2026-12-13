@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d32-91a7-7988-8a6c-cde99bf6f351",
+  "assetId": "01a26d32-ec4f-70aa-9793-a641e44a380a",
+  "approval": "yes",
+  "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Three separate props for this dungeon on transparent. Frontal view. LEFT THIRD a single narrow gothic vertical crimson hanging heraldic banner with a golden sun symbol and torn ends on a horizontal metal rod. CENTER THIRD a single iron medieval wall torch in a sconce with bright orange yellow flame. RIGHT THIRD a pile of old wooden barrels, broken crates, human skulls and rubble near the floor. Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Three separate props for this dungeon on transparent. Frontal view. LEFT THIRD a single narrow gothic vertical crimson hanging heraldic banner with a golden sun symbol and torn ends on a horizontal metal rod. CENTER THIRD a single iron medieval wall torch in a sconce with bright orange yellow flame. RIGHT THIRD a pile of old wooden barrels, broken crates, human skulls and rubble near the floor. Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+    "background": "transparent",
+    "width": 1536,
+    "height": 1024,
+    "reference_images": [
+      "01a26d32-88be-798e-b0e0-3a42b397681c"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d32-88be-798e-b0e0-3a42b397681c"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d32-91a7-7988-8a6c-cde99bf6f351",
+    "format": "png",
+    "sha256": "9abc21279c330c316747a8ecadb690a3ad0be7fc2b6ffb4a94eca1ca16d86450"
+  },
+  "pointsCost": 7,
+  "createdAt": "2026-12-13T02:19:47.6296630+00:00"
+}

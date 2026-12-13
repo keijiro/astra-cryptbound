@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d33-1ee0-7c50-a763-fbe4340f6cd9",
+  "assetId": "01a26d33-7510-7b62-b0d8-4288ab61b8a5",
+  "approval": "yes",
+  "prompt": "Paint widescreen premium dark fantasy game title screen art in this exact style. No HUD. Hero in same pose from behind moved to far LEFT of frame, floating knight, silver steel, torn blue ghost fire, sword and shield. On far RIGHT looming huge rocky golem with sun core and fiery eyes in darkness. Vast vaulted crypt catacombs receding into deep blue mist, orange fires on the edges, sparks, dramatic chiaroscuro. Center negative dark space. Across middle at 40 percent height, huge refined elegant Roman serif gold engraved dimensional metal wordmark reading exactly CRYPTBOUND with delicate horizontal golden ornamental flourishes and tiny diamond beneath. Legible. No other words no UI. Lower middle very dark.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Paint widescreen premium dark fantasy game title screen art in this exact style. No HUD. Hero in same pose from behind moved to far LEFT of frame, floating knight, silver steel, torn blue ghost fire, sword and shield. On far RIGHT looming huge rocky golem with sun core and fiery eyes in darkness. Vast vaulted crypt catacombs receding into deep blue mist, orange fires on the edges, sparks, dramatic chiaroscuro. Center negative dark space. Across middle at 40 percent height, huge refined elegant Roman serif gold engraved dimensional metal wordmark reading exactly CRYPTBOUND with delicate horizontal golden ornamental flourishes and tiny diamond beneath. Legible. No other words no UI. Lower middle very dark.",
+    "width": 1920,
+    "height": 1088,
+    "background": "opaque",
+    "reference_images": [
+      "01a26d33-15f5-7150-b108-413d09da09f5"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept1.png",
+      "assetId": "01a26d33-15f5-7150-b108-413d09da09f5"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d33-1ee0-7c50-a763-fbe4340f6cd9",
+    "format": "png",
+    "sha256": "e77c9d8b6d517dda8beaf7831f684edef8d0d38956999dc4f62c1617a9b4f4b8"
+  },
+  "pointsCost": 7,
+  "createdAt": "2026-12-13T02:20:21.6917020+00:00"
+}

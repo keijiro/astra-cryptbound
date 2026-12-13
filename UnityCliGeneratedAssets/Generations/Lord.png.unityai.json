@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "gpt-image-2-6-flare",
+  "orgId": "20067061194790",
+  "jobId": "01a26d31-ed11-7932-9f6d-2a21f71c6fbb",
+  "assetId": "01a26d32-64ec-7cc8-8fef-87e39e092e9e",
+  "approval": "yes",
+  "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Skeleton LORD third character top row with scarlet red tattered cloak, ornate spiked gothic silver and gold armor and blazing red eyes, heavy gothic steel shield with gold sun emblem, brutal broad blade. THREE separate cutouts in a horizontal row. LEFT quarter one detached armored fist holding a vertical sword pointing straight up. CENTER half front facing floating upper body, including shoulder pauldrons, tattered trailing cloak instead of legs, no arms, no hands, no weapons. RIGHT quarter one isolated kite shield outer face.  Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+  "modelName": "GPT Image 2.6 Flare",
+  "modality": "Image",
+  "params": {
+    "prompt": "Create a professional game sprite kit, isolated cutouts with transparent background. Match reference intricate painterly realism, sharp weathered details, dark fantasy, warm rim lighting, deep shadows. Skeleton LORD third character top row with scarlet red tattered cloak, ornate spiked gothic silver and gold armor and blazing red eyes, heavy gothic steel shield with gold sun emblem, brutal broad blade. THREE separate cutouts in a horizontal row. LEFT quarter one detached armored fist holding a vertical sword pointing straight up. CENTER half front facing floating upper body, including shoulder pauldrons, tattered trailing cloak instead of legs, no arms, no hands, no weapons. RIGHT quarter one isolated kite shield outer face.  Wide clear vertical gaps, objects never touch. Fill height leaving margins. No text, no floor, no cast shadows, no other items.",
+    "background": "transparent",
+    "width": 1536,
+    "height": 1024,
+    "reference_images": [
+      "01a26d31-e444-71da-be94-ae06892b649d"
+    ]
+  },
+  "inputs": [
+    {
+      "param": "reference_images",
+      "file": "concept2.png",
+      "assetId": "01a26d31-e444-71da-be94-ae06892b649d"
+    }
+  ],
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d31-ed11-7932-9f6d-2a21f71c6fbb",
+    "format": "png",
+    "sha256": "555a470362d6a223b5ce8ee41ab46fd9e875010c7e68c1aff98e4a6dfe147c1f"
+  },
+  "pointsCost": 7,
+  "createdAt": "2026-12-13T02:19:11.3899540+00:00"
+}

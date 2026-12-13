@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "unity-ai",
+    "version": "0.4.0-beta.1"
+  },
+  "digitalSourceType": "trainedAlgorithmicMedia",
+  "modelId": "scenario-texture",
+  "orgId": "20067061194790",
+  "jobId": "01a26d2f-d09a-7798-a464-e4b806288337",
+  "assetId": "01a26d31-4507-757f-b0d6-d19497d192a0",
+  "approval": "yes",
+  "prompt": "Seamless photorealistic medieval dungeon ashlar masonry, four staggered rows of massive rectangular dark bluish gray granite stone bricks with rough worn chipped bevels separated by deep thin black cracks. straight on orthographic evenly lit albedo",
+  "modelName": "Scenario Texture",
+  "modality": "Texture2d",
+  "params": {
+    "prompt": "Seamless photorealistic medieval dungeon ashlar masonry, four staggered rows of massive rectangular dark bluish gray granite stone bricks with rough worn chipped bevels separated by deep thin black cracks. straight on orthographic evenly lit albedo",
+    "erase_seam": true
+  },
+  "output": {
+    "index": 1,
+    "count": 1,
+    "generationId": "01a26d2f-d09a-7798-a464-e4b806288337",
+    "format": "png",
+    "sha256": "e7b8a13aadc89119b9f7276a4de68368e3c0a7b6072853dd9051210a31abb01e"
+  },
+  "pointsCost": 29,
+  "createdAt": "2026-12-13T02:17:57.7417420+00:00"
+}
